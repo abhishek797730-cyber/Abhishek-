@@ -1,2 +1,2 @@
 # Abhishek-
-Lormal 
+Lormal talent power AI location 
